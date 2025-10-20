@@ -1,0 +1,10 @@
+library IEEE;
+use IEEE.std_logic_1164.all;
+
+entity L298N_module is
+	port(	clk_50MHz:	in	std_logic;
+			rst:			in	std_logic;
+			
+			forward:		in	std_logic;	--'0' - Backwards, '1' - Forward
+			speed:		in integer;
+			

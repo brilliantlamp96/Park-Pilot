@@ -1,0 +1,13 @@
+library IEEE;
+use ieee.std_logic_1164.all;
+
+entity AutoPark is
+	port(	clock_50MHz:	in		std_logic;
+			rst:				in		std_logic;
+			
+			--SR04 Stuff
+			trigger:			out	std_logic;
+			echo:				in		std_logic;
+			distance:		out	std_logic;
+			led:				out	std_logic_vector(3 downto 0);
+			
